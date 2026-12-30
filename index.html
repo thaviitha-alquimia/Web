@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thaviitha Alquimia | Estudio en Casa · Uñas &amp; Arte</title>
+  <meta name="description" content="Estudio privado en casa en Bogotá. Experiencias de uñas en niveles Classic, Plus y Delux: Semipermanente, Gel Reconstructor, Soft Gel, Acrílico y Polygel. Cita previa por WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Thaviitha Alquimia | Uñas &amp; Arte" />
+  <meta property="og:description" content="«Del propósito divino nace la belleza.» Estudio privado en casa · Bogotá." />
+  <meta property="og:image" content="https://i.ibb.co/xwLxNfG/1797549661403.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://i.ibb.co/xwLxNfG/1797549661403.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070508;
+      --surface: rgba(18, 11, 20, 0.84);
+      --surface-featured: linear-gradient(155deg, rgba(110, 29, 59, 0.34) 0%, rgba(22, 12, 26, 0.94) 100%);
+      --rose-gold: #dfc0b8;
+      --champagne: #f8ece9;
+      --fuchsia: #c94a8d;
+      --line: rgba(223, 192, 184, 0.18);
+      --line-strong: rgba(223, 192, 184, 0.48);
+      --text: #faf4f7;
+      --muted: #cbb8c0;
+    }
+
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      padding-bottom: 5.5rem;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background:
+        radial-gradient(ellipse 80% 45% at 50% 0%, rgba(110, 29, 59, 0.38) 0%, transparent 65%),
+        radial-gradient(circle at 82% 22%, rgba(201, 74, 141, 0.14) 0%, transparent 45%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      position: relative;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .watermark {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background: url("https://i.ibb.co/xwLxNfG/1797549661403.jpg") center 42% / min(540px, 85vw) no-repeat;
+      opacity: 0.048;
+      filter: grayscale(30%) contrast(1.06);
+    }
+
+    nav, .wrap { position: relative; z-index: 1; }
+    .wa-float { position: fixed; z-index: 60; }
+
+    h1, h2, h3 {
+      font-family: 'Cinzel', Georgia, serif;
+      letter-spacing: 0.09em;
+      font-weight: 600;
+    }
+    .quote {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: clamp(1.22rem, 2.5vw, 1.48rem);
+      color: var(--champagne);
+      margin: 0.9rem auto 0;
+      max-width: 580px;
+    }
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+      margin: 0.55rem auto 0;
+      color: var(--rose-gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+    }
+    .ornament::before, .ornament::after {
+      content: "";
+      width: 48px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.9rem 1.3rem;
+      background: rgba(7, 5, 8, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-brand {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(0.78rem, 3vw, 0.98rem);
+      font-weight: 600;
+      color: var(--champagne);
+      text-decoration: none;
+      letter-spacing: 0.11em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .nav-links { display: flex; gap: 1.05rem; align-items: center; flex-shrink: 0; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.82rem; }
+    .nav-links a:hover { color: var(--champagne); }
+    .nav-btn {
+      padding: 0.48rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(110, 29, 59, 0.32);
+      color: var(--champagne) !important;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 1.3rem 3.2rem; }
+
+    header {
+      text-align: center;
+      padding: 3rem 0.5rem 2.7rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .logo-hero {
+      width: min(210px, 55vw);
+      height: min(210px, 55vw);
+      margin: 0 auto 1.4rem;
+      border-radius: 50%;
+      padding: 5px;
+      border: 1px solid var(--line-strong);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.65), 0 0 42px rgba(201, 74, 141, 0.24);
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+    }
+    .logo-hero img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+    .eyebrow {
+      font-size: 0.73rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--rose-gold);
+      margin-bottom: 0.7rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.05rem, 6.6vw, 3.25rem);
+      line-height: 1.14;
+      background: linear-gradient(135deg, #ffffff 0%, var(--champagne) 48%, var(--rose-gold) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-top: 1.05rem;
+      font-size: 0.76rem;
+      color: var(--rose-gold);
+    }
+    .hero-meta span {
+      padding: 0.28rem 0.78rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+    .btn-primary, .btn-ghost {
+      width: 100%;
+      max-width: 295px;
+      padding: 0.92rem 1.85rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #88244a, #3a1638);
+      border: 1px solid var(--line-strong);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(136, 36, 74, 0.35);
+    }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-ghost {
+      border: 1px solid var(--line);
+      color: var(--champagne);
+      font-weight: 500;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    section { padding: 3.35rem 0 0; }
+    .sec-head { text-align: center; margin-bottom: 1.65rem; }
+    .sec-head h2 { margin: 0; font-size: clamp(1.32rem, 3.2vw, 1.62rem); color: var(--champagne); }
+    .sec-head p {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      margin: 0.35rem auto 0;
+      max-width: 580px;
+      color: var(--muted);
+    }
+
+    .cat-tabs, .filters {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.55rem;
+      margin-bottom: 1.6rem;
+    }
+    .tab-btn, .filter-btn {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      padding: 0.52rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .tab-btn.active, .tab-btn:hover,
+    .filter-btn.active, .filter-btn:hover {
+      border-color: var(--line-strong);
+      color: var(--champagne);
+      background: rgba(110, 29, 59, 0.32);
+    }
+
+    .service-group { display: none; }
+    .service-group.active { display: block; }
+
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 1.1rem;
+    }
+    .tier-card {
+      background: var(--surface);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 1.6rem 1.45rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.1rem;
+      position: relative;
+      transition: transform 0.22s, border-color 0.22s;
+    }
+    .tier-card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .tier-card.featured {
+      background: var(--surface-featured);
+      border-color: var(--line-strong);
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.48), 0 0 28px rgba(201, 74, 141, 0.14);
+    }
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--champagne);
+      border: 1px solid var(--line-strong);
+      background: rgba(136, 36, 74, 0.35);
+      padding: 0.22rem 0.68rem;
+      border-radius: 999px;
+      margin-bottom: 0.5rem;
+    }
+    .tier-card h3 { margin: 0; font-size: 1.06rem; color: var(--champagne); }
+    .tier-card .desc { margin: 0.4rem 0 0.75rem; font-size: 0.85rem; color: var(--muted); }
+    .tier-list {
+      margin: 0;
+      padding-left: 1.1rem;
+      font-size: 0.83rem;
+      color: var(--text);
+      display: grid;
+      gap: 0.32rem;
+    }
+    .tier-price {
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: var(--rose-gold);
+      margin-bottom: 0.65rem;
+    }
+    .tier-cta {
+      display: block;
+      text-align: center;
+      padding: 0.78rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(110, 29, 59, 0.28);
+      color: var(--champagne);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: background 0.2s;
+    }
+    .tier-cta:hover { background: rgba(136, 36, 74, 0.5); }
+
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 1rem; }
+    .work-card {
+      margin: 0;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s, border-color 0.22s;
+    }
+    .work-card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+    .work-thumb {
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(160deg, rgba(48, 21, 44, 0.94), rgba(11, 7, 13, 0.97));
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 1.1rem;
+      color: var(--champagne);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .work-card figcaption { padding: 1rem 1.05rem; font-size: 0.85rem; color: var(--muted); }
+    .work-card strong { display: block; color: var(--champagne); margin-bottom: 0.22rem; }
+    .work-cta {
+      display: inline-block;
+      margin-top: 0.55rem;
+      font-size: 0.79rem;
+      color: var(--rose-gold);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line-strong);
+    }
+
+    .compact-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 1.75rem 1.4rem;
+      text-align: center;
+    }
+    .compact-list {
+      list-style: none;
+      margin: 0.95rem auto 0;
+      padding: 0;
+      max-width: 680px;
+      display: grid;
+      gap: 0.65rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: left;
+    }
+    .compact-list strong { color: var(--champagne); }
+
+    .social-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; margin-top: 1.05rem; }
+    .social-links a {
+      padding: 0.56rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid var(--line-strong);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--champagne);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .social-links a:hover { background: rgba(136, 36, 74, 0.32); }
+
+    footer {
+      margin-top: 3.6rem;
+      padding-top: 1.85rem;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    footer .social-links { margin-bottom: 1.05rem; }
+
+    .wa-float {
+      right: 16px;
+      bottom: 16px;
+      background: linear-gradient(135deg, #88244a, #3a1638);
+      border: 1px solid var(--line-strong);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.72rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+    }
+
+    @media (min-width: 601px) {
+      .hero-actions { flex-direction: row; justify-content: center; }
+      .btn-primary, .btn-ghost { width: auto; }
+    }
+    @media (max-width: 600px) {
+      .nav-links a:not(.nav-btn) { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="watermark" aria-hidden="true"></div>
+
+  <nav>
+    <a class="nav-brand" href="#inicio">Thaviitha Alquimia</a>
+    <div class="nav-links">
+      <a href="#experiencias">Experiencias</a>
+      <a href="#galeria">Portafolio</a>
+      <a href="#redes">Redes</a>
+      <a class="nav-btn" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Thaviitha%20Alquimia">Agendar</a>
+    </div>
+  </nav>
+
+  <div class="wrap" id="inicio">
+    <header>
+      <div class="logo-hero">
+        <img src="https://i.ibb.co/xwLxNfG/1797549661403.jpg" alt="Thaviitha Alquimia" />
+      </div>
+      <div class="eyebrow">Estudio en casa · Bogotá · Cita previa</div>
+      <h1>Thaviitha Alquimia</h1>
+      <div class="ornament" aria-hidden="true">✦</div>
+      <p class="quote">«Del propósito divino nace la belleza.» — Experiencias pensadas sin afán, en estética dark-cute, coquette, clean y novias.</p>
+      <div class="hero-meta">
+        <span>Atención 1 a 1</span>
+        <span>Bioseguridad</span>
+        <span>Classic · Plus · Delux</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Thaviitha%20Alquimia">Agendar por WhatsApp</a>
+        <a class="btn-ghost" href="#experiencias">Ver niveles y precios</a>
+      </div>
+    </header>
+
+    <section id="experiencias">
+      <div class="sec-head">
+        <h2>Experiencias &amp; Niveles</h2>
+        <p>Olvídate del arreglo exprés. Elige tu técnica y el nivel de arte que deseas llevar.</p>
+      </div>
+
+      <div class="cat-tabs" role="tablist" aria-label="Categorías de servicios">
+        <button class="tab-btn active" data-tab="semi">Semipermanente</button>
+        <button class="tab-btn" data-tab="refuerzo">Gel Reconstructor</button>
+        <button class="tab-btn" data-tab="extensiones">Soft Gel · Acrílico · Polygel</button>
+      </div>
+
+      <div class="service-group active" id="tab-semi">
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div>
+              <span class="badge">Clásico</span>
+              <h3>Semi Classic</h3>
+              <p class="desc">Acabado limpio, uniforme y brillo espejo sobre tu uña natural.</p>
+              <ul class="tier-list">
+                <li>Preparación y limpieza minuciosa</li>
+                <li>Nivelación base ligera</li>
+                <li>Color plano en gel (1 a 2 tonos)</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$55.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Semipermanente%20Classic%20(%2455.000)">Reserva ahora</a>
+            </div>
+          </article>
+
+          <article class="tier-card featured">
+            <div>
+              <span class="badge">Más solicitado</span>
+              <h3>Semi Plus</h3>
+              <p class="desc">Eleva tu color con detalles sutiles y diseño editorial.</p>
+              <ul class="tier-list">
+                <li>Preparación y limpieza completa</li>
+                <li>Nivelación para mayor duración</li>
+                <li>Francés, aura, cat-eye o 2 uñas decoradas</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$65.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Semipermanente%20Plus%20(%2465.000)">Reserva ahora</a>
+            </div>
+          </article>
+
+          <article class="tier-card">
+            <div>
+              <span class="badge">Experiencia Delux</span>
+              <h3>Semi Delux</h3>
+              <p class="desc">Set de autor con arte detallado en varias o todas las uñas.</p>
+              <ul class="tier-list">
+                <li>Todo lo incluido en Plus</li>
+                <li>Relieve 3D, trazos finos o pedrería seleccionada</li>
+                <li>Sellado reforzado de alta duración</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$75.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Semipermanente%20Delux%20(%2475.000)">Reserva ahora</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="service-group" id="tab-refuerzo">
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div>
+              <span class="badge">Fuerza Base</span>
+              <h3>Gel Classic</h3>
+              <p class="desc">Refuerzo sándwich ideal para uñas cortas, frágiles o en recuperación.</p>
+              <ul class="tier-list">
+                <li>Preparación cuidadosa de la lámina</li>
+                <li>Capa niveladora reconstructora</li>
+                <li>Color plano en gel o tono nude/clean</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$70.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Gel%20Reconstructor%20Classic%20(%2470.000)">Reserva ahora</a>
+            </div>
+          </article>
+
+          <article class="tier-card featured">
+            <div>
+              <span class="badge">Más solicitado</span>
+              <h3>Gel Plus</h3>
+              <p class="desc">Protección estructural con estética coquette, bridal o editorial.</p>
+              <ul class="tier-list">
+                <li>Refuerzo estructural personalizado</li>
+                <li>Efecto perla, cat-eye o francés pulido</li>
+                <li>Hasta 4 uñas con diseño o brillo</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$85.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Gel%20Reconstructor%20Plus%20(%2485.000)">Reserva ahora</a>
+            </div>
+          </article>
+
+          <article class="tier-card">
+            <div>
+              <span class="badge">Cuidado Máximo</span>
+              <h3>Gel Delux</h3>
+              <p class="desc">Máxima resistencia natural combinada con arte de autor.</p>
+              <ul class="tier-list">
+                <li>Todo lo incluido en Plus</li>
+                <li>Diseño completo, 3D delicado o pedrería</li>
+                <li>Acabado editorial de larga duración</li>
+              </ul>
+            </div>
+            <div>
+              <div class="tier-price">$95.000</div>
+              <a class="tier-cta" href="https://wa.me/573234378978?text=Hola%2C%20quiero%20reservar%20Gel%20Reconstructor%20Delux%20(%2495.000)">Reserva ahora</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div cla
